@@ -6,8 +6,8 @@
     "preinstall": "sh -c 'rm -f package-lock.json yarn.lock; case \"$npm_config_user_agent\" in pnpm/*) ;; *) echo \"Use pnpm instead\" >&2; exit 1 ;; esac'",
     "dev": "pnpm run ensure:deps && PORT=8080 BASE_PATH=/ pnpm --filter @workspace/app run dev",
     "ensure:deps": "test -x artifacts/app/node_modules/.bin/vite || pnpm install --frozen-lockfile=false",
-    "build": "pnpm run ensure:deps && pnpm --filter @workspace/app run build",
-    "build:dev": "pnpm run ensure:deps && pnpm --filter @workspace/app run build",
+    "build": "(test -x artifacts/app/node_modules/.bin/vite || pnpm install --frozen-lockfile=false) && cd artifacts/app && ./node_modules/.bin/vite build --config vite.config.ts",
+    "build:dev": "(test -x artifacts/app/node_modules/.bin/vite || pnpm install --frozen-lockfile=false) && cd artifacts/app && ./node_modules/.bin/vite build --config vite.config.ts",
     "typecheck:libs": "tsc --build",
     "typecheck": "pnpm run typecheck:libs && pnpm --filter @workspace/app run typecheck"
   },
