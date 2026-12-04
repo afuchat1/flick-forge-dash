@@ -23,6 +23,7 @@ import SettingsPage from "./pages/SettingsPage";
 import PrivacyPage from "./pages/PrivacyPage";
 import HelpPage from "./pages/HelpPage";
 import TermsPage from "./pages/TermsPage";
+import DevelopersPage from "./pages/DevelopersPage";
 import AuthPage from "./pages/AuthPage";
 import NotFound from "./pages/NotFound";
 import AiFab from "./components/AiFab";
@@ -59,6 +60,7 @@ const App = () => (
           <Route path="/privacy" element={<PrivacyPage />} />
           <Route path="/help" element={<HelpPage />} />
           <Route path="/terms" element={<TermsPage />} />
+          <Route path="/developers" element={<DevelopersPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
         <AiFab />

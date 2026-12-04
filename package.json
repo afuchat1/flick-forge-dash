@@ -16,6 +16,9 @@
     "@replit/connectors-sdk": "^0.4.1"
   },
   "devDependencies": {
+    "drizzle-kit": "0.x",
+    "drizzle-orm": "0.x",
+    "postgres": "^4.2.0",
     "prettier": "^3.8.4",
     "typescript": "~5.9.3"
   }
