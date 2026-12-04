@@ -1,0 +1,1 @@
+- Public third-party API lives in the `movies-api` edge function (GET-only, keyless, per-IP rate limit, TMDB key stays server-side); keep its response shapes backward compatible because external apps depend on them.
